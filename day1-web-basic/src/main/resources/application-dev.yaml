@@ -1,0 +1,9 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /dev
+
+logging:
+  level:
+    com.codeit.note: DEBUG
+    org.springframework.web: DEBUG
