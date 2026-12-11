@@ -9,7 +9,7 @@ Spring Boot 4.1.2, Java 21, Gradle(Groovy)로 확인했습니다.
 | 폴더 | 자율실습 | 내용 |
 |---|---|---|
 | `day1-web-basic` | 자율실습(목요일) | `@Controller` + `@ResponseBody`로 노트 수와 목록을 JSON으로 응답(`/api/notes/count`, `/api/notes`), `application-dev.yaml`에 `org.springframework.web: DEBUG` |
-| `day2-rest-api` | 자율실습(금요일) | `@RestController`로 노트 CRUD API(`POST`, `GET`, `PATCH`, `DELETE /api/notes`), 요청/응답 DTO(record), `ResponseEntity`로 201/204, `@RestControllerAdvice`로 404 오류 응답 |
+| `day2-rest-api` | 자율실습(금요일) | `@Controller` + `@ResponseBody`로 노트 만들기(`@RequestBody`, 201)와 조회(`@PathVariable`, `@RequestParam` 검색), 첨부 파일 업로드(`MultipartFile`, 201)와 내려받기(`Content-Disposition`), `@ControllerAdvice` + `@ResponseBody`로 없는 노트 404 오류 응답 |
 
 각 폴더는 따로 여는 Gradle 프로젝트입니다. IntelliJ에서 폴더를 열고 `NoteApplication`의 `main`을 실행하세요.
 기본 프로필이 dev라서 주소 앞에 context-path `/dev`가 붙습니다. 예: `http://localhost:8080/dev/api/notes`

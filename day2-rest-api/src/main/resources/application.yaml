@@ -3,6 +3,10 @@ spring:
     name: note
   profiles:
     active: dev
+  servlet:
+    multipart:
+      max-file-size: 10MB      # 파일 하나의 최대 크기(기본 1MB)
+      max-request-size: 10MB   # 요청 하나의 최대 크기
 
 note:
   repository:

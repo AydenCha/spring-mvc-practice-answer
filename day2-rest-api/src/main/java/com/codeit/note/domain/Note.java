@@ -22,16 +22,6 @@ public class Note implements Serializable {
         this.content = content;
     }
 
-    // 바꿀 값만 받아 고칩니다. null이면 그대로 둡니다.
-    public void update(String title, String content) {
-        if (title != null) {
-            this.title = title;
-        }
-        if (content != null) {
-            this.content = content;
-        }
-    }
-
     @Override
     public String toString() {
         return "Note{title='" + title + "', content='" + content + "'}";

@@ -12,7 +12,5 @@ public interface NoteService {
 
     List<Note> findAll();
 
-    Note update(UUID id, String title, String content);
-
     void delete(UUID id);
 }

@@ -33,6 +33,7 @@ public class BasicNoteService implements NoteService {
 
     @Override
     public Note find(UUID id) {
+        // 저장소에서 찾고, 없으면(Optional이 비어 있으면) NoteNotFoundException을 던집니다.
         return noteRepository.findById(id)
                 .orElseThrow(() -> new NoteNotFoundException(id));
     }
@@ -43,15 +44,7 @@ public class BasicNoteService implements NoteService {
     }
 
     @Override
-    public Note update(UUID id, String title, String content) {
-        Note note = find(id);          // 없으면 NoteNotFoundException
-        note.update(title, content);
-        return noteRepository.save(note); // 파일 저장소는 같은 파일을 덮어씁니다.
-    }
-
-    @Override
     public void delete(UUID id) {
-        find(id);                      // 없으면 NoteNotFoundException
         noteRepository.deleteById(id);
     }
 }
